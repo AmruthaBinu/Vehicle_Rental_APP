@@ -1,0 +1,16 @@
+# 🧱 Node modules (too big, don’t upload)
+frontend/node_modules/
+backend/node_modules/
+
+# 🔐 Environment and token files
+frontend/.env
+backend/.env
+frontend/token.env
+backend/token.env
+.env
+token.env
+
+# 🧹 Misc / system files
+.DS_Store
+.env.local
+*.log
